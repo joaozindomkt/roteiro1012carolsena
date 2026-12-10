@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roteiro UGC — Promo Relâmpago Gaviões Aldeota (Carol Sena)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #fcf9e8;
+      --surface-white: #ffffff;
+      --brand-green: #116b35;
+      --brand-mint: #d5e6cc;
+      --brand-lime: #e3e587;
+      --brand-orange: #e86f19;
+      --ink-dark: #111111;
+      --text-secondary: #3f473f;
+      --border-width: 2.5px;
+      --shadow-card: 4px 4px 0px #116b35;
+      --shadow-sm: 3px 3px 0px #116b35;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--ink-dark);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--surface-white);
+      border: var(--border-width) solid var(--brand-green);
+      border-radius: 18px;
+      padding: 14px 20px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 24px;
+      break-inside: avoid;
+    }
+
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-wrapper {
+      width: 64px;
+      height: 76px;
+      border-radius: 12px;
+      border: 2px solid var(--brand-green);
+      background: var(--bg-cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .logo-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 800;
+      font-size: 9px;
+      color: var(--brand-green);
+      padding: 4px;
+      line-height: 1.15;
+    }
+
+    .brand-info .eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-orange);
+    }
+
+    .brand-info .brand-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--brand-green);
+      line-height: 1.1;
+    }
+
+    .status-pill {
+      background: var(--brand-lime);
+      border: 2px solid var(--brand-green);
+      border-radius: 9999px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--brand-green);
+      box-shadow: 2px 2px 0px var(--brand-green);
+      white-space: nowrap;
+    }
+
+    /* Hero */
+    .hero-card {
+      background: var(--surface-white);
+      border: var(--border-width) solid var(--brand-green);
+      border-radius: 20px;
+      padding: 24px 22px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 24px;
+      break-inside: avoid;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pill-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      border: 2px solid var(--brand-green);
+    }
+
+    .pill-orange {
+      background: var(--brand-orange);
+      color: #ffffff;
+    }
+
+    .pill-mint {
+      background: var(--brand-mint);
+      color: var(--brand-green);
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark);
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      background: var(--brand-lime);
+      padding: 1px 8px;
+      border-radius: 6px;
+      border: 1.5px solid var(--brand-green);
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+      display: inline-block;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* Section Header */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 28px 0 14px;
+      break-after: avoid;
+    }
+
+    .step-badge {
+      background: var(--brand-lime);
+      color: var(--brand-green);
+      border: 2px solid var(--brand-green);
+      border-radius: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 4px 10px;
+      box-shadow: 2px 2px 0px var(--brand-green);
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--brand-green);
+      letter-spacing: -0.02em;
+    }
+
+    /* Info Grid */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+      break-inside: avoid;
+    }
+
+    .info-item {
+      background: var(--surface-white);
+      border: 2px solid var(--brand-green);
+      border-radius: 14px;
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .info-item.accent-mint {
+      background: var(--brand-mint);
+    }
+
+    .info-item.accent-lime {
+      background: var(--brand-lime);
+    }
+
+    .info-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-green);
+      margin-bottom: 3px;
+    }
+
+    .info-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    /* Intro + Moodboard Card */
+    .folder-wrap {
+      margin-bottom: 24px;
+      break-inside: avoid;
+    }
+
+    .folder-tab {
+      display: inline-block;
+      background: var(--brand-orange);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 5px 14px;
+      border: var(--border-width) solid var(--brand-green);
+      border-bottom: none;
+      border-radius: 10px 10px 0 0;
+      margin-left: 16px;
+    }
+
+    .folder-card {
+      background: var(--surface-white);
+      border: var(--border-width) solid var(--brand-green);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .prompt-box {
+      background: var(--bg-cream);
+      border: 2px solid var(--brand-green);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--ink-dark);
+      margin: 12px 0 16px;
+    }
+
+    .prompt-box strong {
+      color: var(--brand-green);
+    }
+
+    .moodboard-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .mood-slot {
+      border: 2px solid var(--brand-green);
+      border-radius: 14px;
+      background: var(--bg-cream);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .mood-img-box {
+      width: 100%;
+      height: 210px;
+      background: var(--brand-mint);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .mood-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mood-fallback {
+      display: none;
+      padding: 16px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-green);
+    }
+
+    .mood-caption {
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--brand-green);
+      background: var(--surface-white);
+      border-top: 2px solid var(--brand-green);
+    }
+
+    /* Cycle Cards */
+    .cycle-card {
+      background: var(--surface-white);
+      border: var(--border-width) solid var(--brand-green);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+
+    .cycle-top {
+      background: var(--brand-green);
+      color: #ffffff;
+      padding: 11px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .cycle-top h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .cycle-num {
+      background: var(--brand-lime);
+      color: var(--brand-green);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+
+    .cycle-body {
+      padding: 16px 18px;
+    }
+
+    .visual-note {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .visual-note strong {
+      color: var(--ink-dark);
+    }
+
+    .lettering-strip {
+      display: inline-block;
+      background: var(--brand-orange);
+      color: #ffffff;
+      border: 2px solid var(--brand-green);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      box-shadow: 2px 2px 0px var(--brand-green);
+      margin-bottom: 14px;
+    }
+
+    .speech-bubble {
+      border: 2px solid var(--brand-green);
+      border-radius: 16px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .speech-mint {
+      background: var(--brand-mint);
+    }
+
+    .speech-lime {
+      background: var(--brand-lime);
+    }
+
+    .speech-cream {
+      background: var(--bg-cream);
+    }
+
+    .tone-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-green);
+      margin-bottom: 5px;
+    }
+
+    .speech-text {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink-dark);
+      line-height: 1.45;
+    }
+
+    /* Production Notes */
+    .notes-card {
+      background: var(--brand-mint);
+      border: var(--border-width) solid var(--brand-green);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 20px;
+      break-inside: avoid;
+    }
+
+    .note-row {
+      background: var(--surface-white);
+      border: 2px solid var(--brand-green);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .note-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .note-row strong {
+      color: var(--brand-green);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-green);
+      padding-top: 8px;
+    }
+
+    @media (max-width: 560px) {
+      .info-grid,
+      .moodboard-grid {
+        grid-template-columns: 1fr;
+      }
+      .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: var(--bg-cream) !important;
+      }
+      .container {
+        max-width: 100%;
+      }
+      @page {
+        size: A4 portrait;
+        margin: 12mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Cabeçalho -->
+    <header class="top-bar">
+      <div class="brand-box">
+        <div class="logo-wrapper">
+          <img
+            src="logo verde para fundo claro.png"
+            alt="Logo Joãozin do MKT"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="logo-fallback">JOÃOZIN<br>DO MKT</div>
+        </div>
+        <div class="brand-info">
+          <div class="eyebrow">Filmmaking • Design • Tráfego</div>
+          <div class="brand-name">Joãozin do MKT</div>
+        </div>
+      </div>
+      <div class="status-pill">Roteiro UGC • Reels 9:16</div>
+    </header>
+
+    <!-- Capa / Título -->
+    <section class="hero-card">
+      <div class="tag-row">
+        <span class="pill-tag pill-orange">Promo Relâmpago</span>
+        <span class="pill-tag pill-mint">Gaviões 24h Aldeota</span>
+      </div>
+      <h1>Roteiro UGC: <span class="highlight">“Dezembro ainda dá jogo”</span></h1>
+      <p class="hero-sub">Guia prático de gravação, narração e direção visual para <strong>Carol Sena (@carolsenas)</strong>.</p>
+    </section>
+
+    <!-- 01 Informações Gerais -->
+    <div class="section-header">
+      <span class="step-badge">01</span>
+      <h2 class="section-title">Informações Gerais</h2>
+    </div>
+
+    <section class="info-grid">
+      <div class="info-item">
+        <div class="info-label">Formato & Duração</div>
+        <div class="info-value">Reels / TikTok (9:16) • ~24 segundos</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Criadora</div>
+        <div class="info-value">Carol Sena (@carolsenas)</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Cliente</div>
+        <div class="info-value">Academia Gaviões 24h Premium Aldeota (@academiagavioes24haldeota)</div>
+      </div>
+      <div class="info-item accent-lime">
+        <div class="info-label">Oferta & Prazo</div>
+        <div class="info-value">50% OFF na 1ª mensalidade (Plano Start Anual) • Até 31/12/2026</div>
+      </div>
+    </section>
+
+    <!-- 02 Introdução & Moodboard -->
+    <div class="section-header">
+      <span class="step-badge">02</span>
+      <h2 class="section-title">Abertura com IA & Moodboard</h2>
+    </div>
+
+    <div class="folder-wrap">
+      <div class="folder-tab">Start Frame → End Frame + Referências</div>
+      <div class="folder-card">
+        <p class="visual-note">
+          <strong>Start Frame:</strong> Ilustração da águia vermelha estilizada.<br>
+          <strong>End Frame:</strong> Foto da fachada da Gaviões Aldeota (recortada em 9:16, sem barras de interface do celular).
+        </p>
+        <div class="prompt-box">
+          <strong>Prompt (Inglês):</strong> “Dynamic aerial FPV shot following the glowing red stylized eagle from the first frame as it flies fast toward the black and red facade of the Academia Gaviões building. The eagle dives directly toward the upper center of the tall black central wall panel, seamlessly morphing and flattening into the red eagle emblem right above the white 'ACADEMIA GAVIÕES' lettering. As the camera settles on the building facade, frame the shot lower to leave clean negative space (clear blue sky) in the upper third of the vertical frame for text overlay. Smooth cinematic motion, realistic daylight, sharp focus.”
+        </div>
+
+        <div class="moodboard-grid">
+          <div class="mood-slot">
+            <div class="mood-img-box">
+              <img
+                src="b942ecd09d3067208294d0b6a7efeb1a.jpg"
+                alt="Referência Visual 01"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="mood-fallback">Coloque o arquivo <code>b942ecd09d3067208294d0b6a7efeb1a.jpg</code> na mesma pasta deste HTML</div>
+            </div>
+            <div class="mood-caption">Ref. 01 — Estética & Impacto Visual</div>
+          </div>
+
+          <div class="mood-slot">
+            <div class="mood-img-box">
+              <img
+                src="Screenshot_20261210_004708_Chrome.jpg"
+                alt="Referência Visual 02"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="mood-fallback">Coloque o arquivo <code>Screenshot_20261210_004708_Chrome.jpg</code> na mesma pasta deste HTML</div>
+            </div>
+            <div class="mood-caption">Ref. 02 — Composição & Enquadramento</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 Roteiro Detalhado -->
+    <div class="section-header">
+      <span class="step-badge">03</span>
+      <h2 class="section-title">Roteiro Detalhado & Falas</h2>
+    </div>
+
+    <!-- Ciclo 1 -->
+    <article class="cycle-card">
+      <div class="cycle-top">
+        <h3>Linha Mestra + Introdução da Figura</h3>
+        <span class="cycle-num">Ciclo 01</span>
+      </div>
+      <div class="cycle-body">
+        <p class="visual-note">
+          <strong>Visual:</strong> Abertura gerada por IA. A águia vermelha estilizada voa em alta velocidade em direção à fachada vermelha e preta da Gaviões Aldeota, mergulha direto no painel central preto e se funde, via efeito morph, ao símbolo vermelho logo acima do letreiro “ACADEMIA GAVIÕES 24 horas”. Corte seco na batida para o primeiro B-roll de treino do banco existente (Carol iniciando um exercício na musculação).
+        </p>
+        <div class="lettering-strip">LETTERING: PERDEU A BLACK?</div>
+        <div class="speech-bubble speech-mint">
+          <div class="tone-label">Narração • Tom íntimo e direto (áudio de WhatsApp para uma amiga)</div>
+          <div class="speech-text">“Se você perdeu a Black Gaviões e já tá naquela desculpa de que agora só volta em janeiro… pera aí.”</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Ciclo 2 -->
+    <article class="cycle-card">
+      <div class="cycle-top">
+        <h3>Identificação e Contraste</h3>
+        <span class="cycle-num">Ciclo 02</span>
+      </div>
+      <div class="cycle-body">
+        <p class="visual-note">
+          <strong>Visual:</strong> B-roll existente de treino: take médio/aberto da Carol executando um exercício de musculação com consistência e foco, transmitindo rotina real de treino.
+        </p>
+        <div class="lettering-strip">LETTERING: AINDA DÁ PRA COMEÇAR EM DEZEMBRO</div>
+        <div class="speech-bubble speech-cream">
+          <div class="tone-label">Narração • Tom próximo, conversacional</div>
+          <div class="speech-text">“A gente sabe que fim de ano é uma correria, mas dá super pra fechar dezembro treinando baratinho.”</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Ciclo 3 -->
+    <article class="cycle-card">
+      <div class="cycle-top">
+        <h3>Escalada e Clareza na Oferta</h3>
+        <span class="cycle-num">Ciclo 03</span>
+      </div>
+      <div class="cycle-body">
+        <p class="visual-note">
+          <strong>Visual:</strong> Decupagem dinâmica do acervo: sequência rápida de 3 takes de ~1,5s com variações de exercícios intensos da Carol na musculação (ex.: agachamento, puxada ou leg press), destacando dinamismo e carga.
+        </p>
+        <div class="lettering-strip">LETTERING: 50% OFF NA 1ª MENSALIDADE | PLANO START ANUAL</div>
+        <div class="speech-bubble speech-lime">
+          <div class="tone-label">Narração • Ritmo fluido e claro na condição</div>
+          <div class="speech-text">“Até o dia 31 de dezembro você consegue entrar na Gaviões pagando metade da primeira mensalidade no Plano Start Anual.”</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Ciclo 4 -->
+    <article class="cycle-card">
+      <div class="cycle-top">
+        <h3>O Pico e o Encerramento (Peak-End Rule)</h3>
+        <span class="cycle-num">Ciclo 04</span>
+      </div>
+      <div class="cycle-body">
+        <p class="visual-note">
+          <strong>Visual:</strong> B-roll de encerramento do banco de vídeos: take potente de finalização ou repetição pesada de uma série, mantendo a intensidade visual até o fechamento com o lettering da oferta.
+        </p>
+        <div class="lettering-strip">LETTERING: SÓ ATÉ 31/12 — PLANO START ANUAL | VEM SER GAVIÕES</div>
+        <div class="speech-bubble speech-mint">
+          <div class="tone-label">Narração • Energia leve e natural</div>
+          <div class="speech-text">“Mas lembra que vai até 31/12 e vale apenas pro Plano Start Anual, viu? Então cuida e vem treinar que nosso 2027 vai ser tudooo!”</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 Notas de Produção -->
+    <div class="section-header">
+      <span class="step-badge">04</span>
+      <h2 class="section-title">Notas de Gravação, Edição e Legenda</h2>
+    </div>
+
+    <section class="notes-card">
+      <div class="note-row">
+        <strong>Gravação do voice-over:</strong> Apenas o áudio precisa ser gravado pela Carol. Gravar sem impostação de locutora comercial, mantendo pausas curtas e o vocabulário natural dela (“a gente”, ritmo de diário de treino).
+      </div>
+      <div class="note-row">
+        <strong>Decupagem e Seleção de B-rolls:</strong> Selecionar do banco existente apenas takes gravados na área de musculação e aparelhos, priorizando boa iluminação e variedade de ângulos.
+      </div>
+      <div class="note-row">
+        <strong>Sugestão de legenda:</strong> “Perdeu a Black e achou que ia deixar o treino só pro ano que vem? Calma! Até dia 31/12 você garante 50% de desconto na primeira mensalidade exclusivo no Plano Start Anual da Gaviões. 🔥” <em>(Incluir o cupom ou o link da unidade Aldeota caso a mecânica da campanha peça código).</em>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Joãozin do MKT • Roteiro UGC — Promo Relâmpago Gaviões Aldeota
+    </footer>
+
+  </div>
+</body>
+</html>
